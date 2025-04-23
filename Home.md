@@ -27,7 +27,7 @@ Many community members, like Sophia, wish to find and attend local community eve
   * FR2: [Allow a user to post an event](https://github.com/ljsmith2013/CS690FinalProject/issues/2)
   * FR5: [The system should associate user name with events they post](https://github.com/ljsmith2013/CS690FinalProject/issues/6)
   * NF1: [The system must persistently store event data](https://github.com/ljsmith2013/CS690FinalProject/issues/5)
-  * NF2: [The system shall implement graceful error handling](https://github.com/ljsmith2013/CS690FinalProject/issues/8)
+  * NF2: [The system shall implement graceful error handling and should only accept valid inputs](https://github.com/ljsmith2013/CS690FinalProject/issues/8)
 * UC2: A community member would like to view an event. 
   * FR1: [Support event organizer and community member user types](https://github.com/ljsmith2013/CS690FinalProject/issues/1)
   * FR3: [Allow community member users to search events by date](https://github.com/ljsmith2013/CS690FinalProject/issues/3)
