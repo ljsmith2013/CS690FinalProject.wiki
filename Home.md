@@ -25,8 +25,8 @@ Many community members, like Sophia, wish to find and attend local community eve
 * UC1: An event organizer would like to post their event. 
   * FR1: [Support event organizer and community member user types](https://github.com/ljsmith2013/CS690FinalProject/issues/1)
   * FR2: [Allow a user to post an event](https://github.com/ljsmith2013/CS690FinalProject/issues/2)
+  * FR5: [The system should associate user name with events they post](https://github.com/ljsmith2013/CS690FinalProject/issues/6)
   * NF1: [The system must persistently store event data](https://github.com/ljsmith2013/CS690FinalProject/issues/5)
-  * NF2: [The system should associate user name with events they post](https://github.com/ljsmith2013/CS690FinalProject/issues/6)
 * UC2: A community member would like to view an event. 
   * FR1: [Support event organizer and community member user types](https://github.com/ljsmith2013/CS690FinalProject/issues/1)
   * FR3: [Allow community member users to search events by date](https://github.com/ljsmith2013/CS690FinalProject/issues/3)
@@ -35,7 +35,8 @@ Many community members, like Sophia, wish to find and attend local community eve
   * FR1: [Support event organizer and community member user types](https://github.com/ljsmith2013/CS690FinalProject/issues/1)
   * FR3: [Allow community member users to search events by date](https://github.com/ljsmith2013/CS690FinalProject/issues/3)
   * FR4: [Allow community member users to save events to view later](https://github.com/ljsmith2013/CS690FinalProject/issues/4)
+  * FR6: [The system should associate a user's name with events they save](https://github.com/ljsmith2013/CS690FinalProject/issues/7)
   * NF1: [The system must persistently store event data](https://github.com/ljsmith2013/CS690FinalProject/issues/5)
-  * NF3: [The system should associate a user's name with events they save](https://github.com/ljsmith2013/CS690FinalProject/issues/7)
+
 
 
