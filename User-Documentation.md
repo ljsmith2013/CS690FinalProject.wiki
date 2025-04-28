@@ -20,9 +20,9 @@ The CommunityCalendar is a .NET CLI application which allows event organizers to
 1. Choose whether you are a new or existing user
 `Are you a new or existing user? (type new or existing, or type back to return)`
 * Existing
- * You will be prompted to enter your username
- * The entered username will be checked against existing usernames
- * If found, a "Welcome back!" message displays
- * If not found, the option to create the username or try again is presented
+  * You will be prompted to enter your username
+  * The entered username will be checked against existing usernames
+  * If found, a "Welcome back!" message displays
+  * If not found, the option to create the username or try again is presented
 * New
- * 
+  * 
