@@ -19,10 +19,31 @@ The CommunityCalendar is a .NET CLI application which allows event organizers to
 # Event Organizer Experience
 1. Choose whether you are a new or existing user
 `Are you a new or existing user? (type new or existing, or type back to return)`
-* Existing
+* `existing`
   * You will be prompted to enter your username
   * The entered username will be checked against existing usernames
   * If found, a "Welcome back!" message displays
   * If not found, the option to create the username or try again is presented
-* New
-  * 
+* `new`
+  * You will be prompted to enter your desired username, which will be checked for uniqueness
+  * If the entered username is unique, a success message will display
+  * If the entered username is not unique, you will be asked to enter a different username
+* `back`
+  * Returns you to the main menu
+2. After logging in or creating your profile, you can choose to view your events or create a new event
+`Would you like to view your existing events, or create a new one? (Type view or create, or type back to return)`
+* `view`
+  * Lists all events associated with your username
+* `create`
+  * Takes you through the event creation process, where you'll enter event name, date, time, and details (pay close attention to required formatting; formatting checks forthcoming in ver.2)
+* `back`
+  * Returns you to the main menu
+# Community Member Experience
+1. Date Search
+`Please enter a date to see what events are happening on that day. (MM/DD/YYYY, or type back to return)`
+* Shows any events that match the requested date, and their subsequent details
+* If no matching events are found `No events found on [date]` returns
+2. Perform Another Search or Exit
+`Would you like to search for another event? (type yes or no)`
+* `Yes` allows another search to be performed
+* `No` returns you to the main menu
