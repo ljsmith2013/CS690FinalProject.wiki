@@ -1,9 +1,7 @@
 # Overview
-
 The CommunityCalendar is a .NET CLI application which allows event organizers to post and view their events, and allows community members to search events that have been posted by date.
 
 # Requirements
-
 * [.NET installed](https://learn.microsoft.com/en-us/dotnet/core/install/windows)
 * Download the [latest release](https://github.com/ljsmith2013/CS690FinalProject/releases/tag/v1.0.0)
 
