@@ -64,10 +64,12 @@ The CommunityCalendar is a .NET CLI application which allows event organizers to
 * Shows any events that match the requested date, and their subsequent details
 * If no matching events are found `No events found on [date]` returns
 2. Perform Another Search or Exit
+
 **For v1.0.0:**
 `Would you like to search for another event? (type yes or no)`
 * `Yes` allows another search to be performed
 * `No` returns you to the main menu
+
 **For v2.0.0 and above:**
 *** Options and outcomes remain unchanged from v1.0.0, but are now selector-based, so there is no need for text entry.**
 
