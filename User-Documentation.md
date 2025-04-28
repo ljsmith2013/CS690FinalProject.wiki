@@ -24,6 +24,7 @@ The CommunityCalendar is a .NET CLI application which allows event organizers to
 1. Choose whether you are a new or existing user
 
 **For v1.0.0:**
+
 `Are you a new or existing user? (type new or existing, or type back to return)`
 * `existing`
   * You will be prompted to enter your username
@@ -37,12 +38,13 @@ The CommunityCalendar is a .NET CLI application which allows event organizers to
 * `back`
   * Returns you to the main menu
 
-**For v2.0.0 and above:*
+**For v2.0.0 and above:**
 * Options and outcomes remain unchanged from v1.0.0, but are now selector-based, so there is no need for text entry.
 
 2. After logging in or creating your profile, you can choose to view your events or create a new event
 
 **For v1.0.0:**
+
 `Would you like to view your existing events, or create a new one? (Type view or create, or type back to return)`
 * `view`
   * Lists all events associated with your username
