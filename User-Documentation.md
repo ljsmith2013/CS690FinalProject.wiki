@@ -5,7 +5,7 @@ The CommunityCalendar is a .NET CLI application which allows event organizers to
 # Requirements
 
 * [.NET installed](https://learn.microsoft.com/en-us/dotnet/core/install/windows)
-* Download code folder from this repo
+* Download the [latest release](https://github.com/ljsmith2013/CS690FinalProject/releases/tag/v1.0.0)
 
 # Run the Application
 Follow directions in the deployment documentation.
