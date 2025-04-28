@@ -8,7 +8,7 @@ The CommunityCalendar is a .NET CLI application which allows event organizers to
 * Download the [latest release](https://github.com/ljsmith2013/CS690FinalProject/releases/tag/v1.0.0)
 
 # Run the Application
-Follow directions in the deployment documentation.
+[Follow the directions in the deployment documentation.](https://github.com/ljsmith2013/CS690FinalProject/wiki/Deployment-Documentation)
 
 # Mode Select
 ## On launch, you will be able to select the mode you would like to use: event organizer or community member.
