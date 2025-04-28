@@ -2,7 +2,7 @@
 * [.NET installed](https://learn.microsoft.com/en-us/dotnet/core/install/windows)
 
 # Download 
-1. [Download the latest release (zip file)](https://github.com/ljsmith2013/CS690FinalProject/releases/tag/v1.0.0)
+1. [Download the latest release (zip file)](https://github.com/ljsmith2013/CS690FinalProject/releases)
 2. Unzip the file locally
 
 # Run the Application
