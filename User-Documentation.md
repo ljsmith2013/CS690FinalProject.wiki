@@ -8,7 +8,7 @@ The CommunityCalendar is a .NET CLI application which allows event organizers to
 * Download code folder from this repo
 
 # Run the Application
-`dotnet run --project CommunityCalendar/CommunityCalendar.csproj`
+Follow directions in the deployment documentation.
 
 # Mode Select
 ## On launch, you will be able to select the mode you would like to use: event organizer or community member.
