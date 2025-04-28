@@ -12,8 +12,8 @@ The CommunityCalendar is a .NET CLI application which allows event organizers to
 # Mode Select
 ## On launch, you will be able to select the mode you would like to use: event organizer or community member.
 `Please Select Mode: Event Organizer or Community Member (Type event organizer or community member, or type exit to leave the application.)`
-* Typing "event organizer" will take you to the Event Organizer Experience
-* Typing "community member" will take you to the [Community Member Experience](github.com/ljsmith2013/CS690FinalProject/wiki/User-Documentation#Event-Organizer-Experience)
+* Typing "event organizer" will take you to the [Event Organizer Experience](https://github.com/ljsmith2013/CS690FinalProject/wiki/User-Documentation#event-organizer-experience)
+* Typing "community member" will take you to the Community Member Experience
 * Typing "exit" will leave the application
 
 # Event Organizer Experience
